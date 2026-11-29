@@ -100,7 +100,7 @@ $$\color{#922042} \text{˚ ♫彡｡.:・¤ﾟ♫彡｡.:・¤ﾟ♫彡｡.:・�
             <span style="font-family: sans-serif;">ㅤLovemail</span>
           </summary>
           val, feng, reki, hayden, axel, riku, alex, xinli, ares, kuro, 
-          fax,Church,himeno, eiko, pearl, natz  [ask to be added/removed]
+          fax,Church,himeno, eiko, pearl, natz.  
         </details>
       </td>
     </tr>
