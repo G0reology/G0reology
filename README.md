@@ -66,6 +66,7 @@ $$\color{#922042} \text{˚ ♫彡｡.:・¤ﾟ♫彡｡.:・¤ﾟ♫彡｡.:・�
           <a href="https://github.com/pt-ship-nominations">pt ship nominations</a>
           <a href="https://github.com/knox-event">knox event</a>
           <a href="https://github.com/THE-TEMPIST">THE TEMPIST</a>
+          <a href="https://github.com/music-town">music town</a>
         </details>
       </td>
     </tr>
