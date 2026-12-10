@@ -81,7 +81,7 @@ $$\color{#922042} \text{˚ ♫彡｡.:・¤ﾟ♫彡｡.:・¤ﾟ♫彡｡.:・�
 
 <div align="center">
   
-|  <p align="center"> <a href="https://en.pronouns.page/@hazeshift"><img src="https://github.com/user-attachments/assets/7171f8a2-8845-47d7-b8ee-74b1b01e5a2b" height="250"/></a> | <p align="center"> <a href="https://goreyhugs.straw.page"><img src="https://github.com/user-attachments/assets/0d4fb908-c023-460d-946d-3cf158dd090e" height="250"/></a> |
+|  <p align="center"> <a href="https://en.pronouns.page/@hazeshift"><img src="https://github.com/user-attachments/assets/7171f8a2-8845-47d7-b8ee-74b1b01e5a2b" height="250"/></a> | <p align="center"> <a href="https://mangadori.straw.page"><img src="https://github.com/user-attachments/assets/0d4fb908-c023-460d-946d-3cf158dd090e" height="250"/></a> |
 | --- | --- |
 
 </div>
