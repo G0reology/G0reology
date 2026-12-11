@@ -9,8 +9,7 @@
 <div align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Bricolage+Grotesque&pause=1000&color=67F7D457&width=435&lines=who+will+save+you;from+yourself%3F++%28%E2%97%9E%E2%80%B8%E2%97%9F+%29" alt="Typing SVG" /></a>
 
-<img src="https://github.com/user-attachments/assets/95346096-07d6-4162-b407-c7ec0a173e84" alt="baku" width="290" height="auto" align="left" />
-
+<img src="https://github.com/user-attachments/assets/850ce27a-f79c-4e09-843f-474a1d2f30de" alt="baku" width="290" height="auto" align="left" />
 
 
 
@@ -35,7 +34,7 @@ $$\color{#922042} \text{˚ ♫彡｡.:・¤ﾟ♫彡｡.:・¤ﾟ♫彡｡.:・�
   <tr>
     <!-- Left Column: Large Image Block -->
     <td rowspan="4" width="60%" valign="top">
-      <img src="https://github.com/user-attachments/assets/eb4e57ff-9875-4a0d-9088-7ea6e7a84474" width="300">
+      <img src="https://github.com/user-attachments/assets/3cf3f7cd-96e3-4a7d-ac8a-6364e2c76eb5" width="300">
   
    
       
