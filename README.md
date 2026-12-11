@@ -34,9 +34,10 @@ $$\color{#922042} \text{˚ ♫彡｡.:・¤ﾟ♫彡｡.:・¤ﾟ♫彡｡.:・�
   <tr>
     <!-- Left Column: Large Image Block -->
     <td rowspan="4" width="60%" valign="top">
-      <img src="https://github.com/user-attachments/assets/3cf3f7cd-96e3-4a7d-ac8a-6364e2c76eb5" width="300">
+      <img src="https://github.com/user-attachments/assets/a568fb02-4678-45d5-8134-4733de5866ed" width="300">
   
-   
+  
+
       
   </tr>
   
