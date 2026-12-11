@@ -101,7 +101,7 @@ $$\color{#922042} \text{˚ ♫彡｡.:・¤ﾟ♫彡｡.:・¤ﾟ♫彡｡.:・�
           <summary style="color: #99d6c2;">
             <span style="font-family: sans-serif;">ㅤLovemail</span>
           </summary>
-          val, feng, reki, hayden, axel, riku, alex, xinli, ares, kuro, 
+          [val](https://github.com/protectioncharm), feng, reki, hayden, axel, riku, alex, xinli, ares, kuro, 
           fax,Church,himeno, eiko, pearl, natz.  
         </details>
       </td>
