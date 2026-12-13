@@ -8,7 +8,7 @@
 <div align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Bricolage+Grotesque&pause=1000&color=67F7D457&width=435&lines=who+will+save+you;from+yourself%3F++%28%E2%97%9E%E2%80%B8%E2%97%9F+%29" alt="Typing SVG" /></a>
 
-<img src="https://github.com/user-attachments/assets/4beeab4a-07a7-4a9a-a53d-5bb4fbab4968" alt="baku" width="290" height="auto" align="left" />
+<img src="https://github.com/user-attachments/assets/dd2634d2-62c2-4667-836a-c6942369bbba" alt="baku" width="290" height="auto" align="left" />
 
 
 
