@@ -33,7 +33,7 @@ $$\color{#cbf77b} \text{˚ ♫彡｡.:MW my gc ・¤ﾟ♫彡｡.:・¤ﾟ♫彡
   <tr>
     <!-- Left Column: Large Image Block -->
     <td rowspan="4" width="60%" valign="top">
-      <img src="https://github.com/user-attachments/assets/a568fb02-4678-45d5-8134-4733de5866ed" width="300">
+      <img src="https://github.com/user-attachments/assets/01e33154-d3df-4e79-8dda-7737c91a4478" width="300">
   
   
 
