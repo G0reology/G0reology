@@ -134,6 +134,13 @@ $$\color{#cbf77b} \text{˚ ♫彡｡.:MW my gc ・¤ﾟ♫彡｡.:・¤ﾟ♫彡
 
 
 
+
+
+
+
+
+
+
 <p align="center">
 <img src="https://github.com/user-attachments/assets/772440ed-237d-4b65-9fae-466208623712" alt="baku" width="1000" height="auto" align="left" />
 
