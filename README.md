@@ -13,10 +13,10 @@
 
 
 <p align="left">
-$$\color{#99d6c2} \text{˚ in a room full of people°}$$
-$$\color{#922042} \text{˚ i look around°}$$
-$$\color{#99d6c2} \text{˚ for you °}$$
-$$\color{#922042} \text{˚ ♫彡｡.:・¤ﾟ♫彡｡.:・¤ﾟ♫彡｡.:・¤ﾟ°}$$
+$$\color{#cbf77b} \text{˚ in a room full of people°}$$
+$$\color{#217785} \text{˚ i look around°}$$
+$$\color{#040543} \text{˚ for you °}$$
+$$\color{#cbf77b} \text{˚ ♫彡｡.:MW my gc ・¤ﾟ♫彡｡.:・¤ﾟ♫彡｡.:・¤ﾟ°}$$
 
 
 
