@@ -48,7 +48,7 @@ $$\color{#922042} \text{˚ ♫彡｡.:・¤ﾟ♫彡｡.:・¤ﾟ♫彡｡.:・�
 
 
 
-<p align="left"> <table> <td> <p align="center"> <a href="https://organz.atabook.org/"><img src="https://github.com/user-attachments/assets/7cc22966-0227-4bb4-8be7-76e1a3a4fc17" height="250"/></a></td> </table>
+<p align="left"> <table> <td> <p align="center"> <a href="https://organz.atabook.org/"><img src="https://github.com/user-attachments/assets/78623b46-9373-4217-9d36-e193f7f33e27" height="250"/></a></td> </table>
 
 
 
@@ -81,10 +81,11 @@ $$\color{#922042} \text{˚ ♫彡｡.:・¤ﾟ♫彡｡.:・¤ﾟ♫彡｡.:・�
 
 <div align="center">
   
-|  <p align="center"> <a href="https://en.pronouns.page/@hazeshift"><img src="https://github.com/user-attachments/assets/7171f8a2-8845-47d7-b8ee-74b1b01e5a2b" height="250"/></a> | <p align="center"> <a href="https://samuraiscure.straw.page"><img src="https://github.com/user-attachments/assets/0d4fb908-c023-460d-946d-3cf158dd090e" height="250"/></a> |
+|  <p align="center"> <a href="https://en.pronouns.page/@hazeshift"><img src="https://github.com/user-attachments/assets/a73bc22f-37e0-4442-a035-fac931089ada" height="250"/></a> | <p align="center"> <a href="https://samuraiscure.straw.page"><img src="https://github.com/user-attachments/assets/af1a2b7c-6f1c-49d5-a508-f411b9d721b5" height="250"/></a> |
 | --- | --- |
 
 </div>
+
 
 
 
