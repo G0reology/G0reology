@@ -40,7 +40,7 @@ $$\color{#922042} \text{˚ ♫彡｡.:・¤ﾟ♫彡｡.:・¤ﾟ♫彡｡.:・�
       
   </tr>
   
-<img src="https://github.com/user-attachments/assets/91b372b4-382c-47eb-9f51-14f9df85562b" alt="baku" width="250" height="auto" align="center" />
+<img src="https://github.com/user-attachments/assets/4beeab4a-07a7-4a9a-a53d-5bb4fbab4968" alt="baku" width="250" height="auto" align="center" />
 
 
 
@@ -76,7 +76,7 @@ $$\color{#922042} \text{˚ ♫彡｡.:・¤ﾟ♫彡｡.:・¤ﾟ♫彡｡.:・�
   <p></p>
 </div>
 
-<img src="https://github.com/user-attachments/assets/91b372b4-382c-47eb-9f51-14f9df85562b" alt="baku" width="250" height="auto" align="center" />
+<img src="https://github.com/user-attachments/assets/4beeab4a-07a7-4a9a-a53d-5bb4fbab4968" alt="baku" width="250" height="auto" align="center" />
 
 
 <div align="center">
