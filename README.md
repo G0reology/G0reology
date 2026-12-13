@@ -119,10 +119,10 @@ $$\color{#cbf77b} \text{˚ ♫彡｡.:MW my gc ・¤ﾟ♫彡｡.:・¤ﾟ♫彡
 <img src="https://github.com/user-attachments/assets/45fa6599-131d-4c6e-9495-8984c1a4ecdf" alt="baku" width="290" height="auto" align="center" />
 
 
+
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ypddj4cxdomrhjyvzl3meny2se&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=9e9e9e&bar_color_cover=false"
-
 
 
 
