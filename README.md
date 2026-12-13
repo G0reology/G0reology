@@ -15,7 +15,7 @@
 <p align="left">
 $$\color{#cbf77b} \text{˚ in a room full of people°}$$
 $$\color{#217785} \text{˚ i look around°}$$
-$$\color{#040543} \text{˚ for you °}$$
+$$\color{#105560} \text{˚ for you °}$$
 $$\color{#cbf77b} \text{˚ ♫彡｡.:MW my gc ・¤ﾟ♫彡｡.:・¤ﾟ♫彡｡.:・¤ﾟ°}$$
 
 
