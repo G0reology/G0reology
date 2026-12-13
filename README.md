@@ -1,6 +1,5 @@
 
-<img src="https://github.com/user-attachments/assets/c8185dea-0f58-440d-b05d-6c6179cb5937" alt="baku" width="1000" height="auto" align="left" />
-
+<img src="https://github.com/user-attachments/assets/772440ed-237d-4b65-9fae-466208623712" alt="baku" width="1000" height="auto" align="left" />
 
 
 <p align="center">
@@ -134,6 +133,5 @@ $$\color{#922042} \text{˚ ♫彡｡.:・¤ﾟ♫彡｡.:・¤ﾟ♫彡｡.:・�
 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/c8185dea-0f58-440d-b05d-6c6179cb5937" alt="baku" width="1000" height="auto" align="left" />
-
+<img src="https://github.com/user-attachments/assets/772440ed-237d-4b65-9fae-466208623712" alt="baku" width="1000" height="auto" align="left" />
 
