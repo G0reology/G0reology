@@ -81,7 +81,7 @@ $$\color{#cbf77b} \text{˚ ♫彡｡.:MW my gc ・¤ﾟ♫彡｡.:・¤ﾟ♫彡
 
 <div align="center">
   
-|  <p align="center"> <a href="https://en.pronouns.page/@hazeshift"><img src="https://github.com/user-attachments/assets/a73bc22f-37e0-4442-a035-fac931089ada" height="250"/></a> | <p align="center"> <a href="https://samuraiscure.straw.page"><img src="https://github.com/user-attachments/assets/af1a2b7c-6f1c-49d5-a508-f411b9d721b5" height="250"/></a> |
+|  <p align="center"> <a href="https://pronouns.cc/@Goreboy"><img src="https://github.com/user-attachments/assets/a73bc22f-37e0-4442-a035-fac931089ada" height="250"/></a> | <p align="center"> <a href="https://samuraiscure.straw.page"><img src="https://github.com/user-attachments/assets/af1a2b7c-6f1c-49d5-a508-f411b9d721b5" height="250"/></a> |
 | --- | --- |
 
 </div>
