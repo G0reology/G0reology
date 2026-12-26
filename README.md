@@ -1,9 +1,10 @@
+<img width="20" height="20" alt="kit__fliter--warm-sea__channel--red__mode--normal" src="https://github.com/user-attachments/assets/0f1c028c-5586-44c9-a7f9-5e0f1f4ab31b" />
 
 <img src="https://github.com/user-attachments/assets/772440ed-237d-4b65-9fae-466208623712" alt="baku" width="1000" height="auto" align="left" />
 
 
 <p align="center">
-<img src="https://visitor-badge.laobi.icu/badge?page_id=G0reology.visitor-badge&left_text=%E2%98%A3%20Pirates%20%E2%98%A3&left_color=%23105560&right_color=%23cbf77b&radius=0" alt="visitor badge"/>
+<img src="https://github.com/user-attachments/assets/772440ed-237d-4b65-9fae-466208623712" alt="baku" width="20" height="20" align="left" /><img src="https://visitor-badge.laobi.icu/badge?page_id=G0reology.visitor-badge&left_text=%E2%98%A3%20Pirates%20%E2%98%A3&left_color=%23105560&right_color=%23cbf77b&radius=0" alt="visitor badge"/>
 
 <div align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Bricolage+Grotesque&pause=1000&color=67F7D457&width=435&lines=who+will+save+you;from+yourself%3F++%28%E2%97%9E%E2%80%B8%E2%97%9F+%29" alt="Typing SVG" /></a>
