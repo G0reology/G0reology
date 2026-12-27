@@ -46,9 +46,7 @@ $$\color{#cbf77b} \text{˚ ♫彡｡.:MW my gc ・¤ﾟ♫彡｡.:・¤ﾟ♫彡
 
 
 
-
-
-|  <p align="center"> <a href="https://organz.atabook.org/"><img src="https://github.com/user-attachments/assets/5c0d37fd-1d16-4268-829e-0d8f4b12efb9" height="250"/></a> | <p align="center"> <a href="https://rentry.co/SasukeUwumaki"><img src="https://github.com/user-attachments/assets/8982d0be-631c-4a85-9fce-1359a3cc66f1" height="250"/></a> |
+|  <p align="center"> <a href="https://organz.atabook.org/"><img src="https://github.com/user-attachments/assets/8dd8c8f2-97d5-48b4-8f8c-af015d43d8c1" height="250"/></a> | <p align="center"> <a href="https://rentry.co/SasukeUwumaki"><img src="https://github.com/user-attachments/assets/000acdf8-4671-4b9c-b231-199359473d2c" height="250"/></a> |
 | --- | --- |
 
 
@@ -83,12 +81,10 @@ $$\color{#cbf77b} \text{˚ ♫彡｡.:MW my gc ・¤ﾟ♫彡｡.:・¤ﾟ♫彡
 
 <div align="center">
   
-|  <p align="center"> <a href="https://pronouns.cc/@Goreboy"><img src="https://github.com/user-attachments/assets/3e221cb6-6e8f-4907-98af-5d35ee01d8a8" height="250"/></a> | <p align="center"> <a href="https://samuraiscure.straw.page"><img src="https://github.com/user-attachments/assets/00fd1fc7-aed2-4197-b55e-56aac013593f" height="250"/></a> |
+|  <p align="center"> <a href="https://pronouns.cc/@Goreboy"><img src="https://github.com/user-attachments/assets/f9a7c294-9c07-433f-baa0-1967bddc6732" height="250"/></a> | <p align="center"> <a href="https://samuraiscure.straw.page"><img src="https://github.com/user-attachments/assets/0ea88b96-9f6f-490b-9d01-b5b4eeab1d7b" height="250"/></a> |
 | --- | --- |
 
 </div>
-
-
 
 
 
