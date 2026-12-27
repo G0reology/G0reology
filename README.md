@@ -1,4 +1,3 @@
-<img width="512" height="512" alt="at__fliter--warm-sea__channel--red__mode--normal" src="https://github.com/user-attachments/assets/494c013c-02a9-4347-a280-641b8cb04661" />
 
 <img src="https://github.com/user-attachments/assets/772440ed-237d-4b65-9fae-466208623712" alt="baku" width="1000" height="auto" align="left" />
 
@@ -48,7 +47,8 @@ $$\color{#cbf77b} \text{˚ ♫彡｡.:MW my gc ・¤ﾟ♫彡｡.:・¤ﾟ♫彡
 
 
 
-|  <p align="center"> <a href="https://organz.atabook.org/"><img src="https://github.com/user-attachments/assets/5c0d37fd-1d16-4268-829e-0d8f4b12efb9" height="250"/></a> | <p align="center"> <a href="https://rentry.co/SasukeUwumaki"><img src="https://github.com/user-attachments/assets/f294f878-f0ca-4d9a-916a-ce02bcf1d099" height="250"/></a> |
+
+|  <p align="center"> <a href="https://organz.atabook.org/"><img src="https://github.com/user-attachments/assets/5c0d37fd-1d16-4268-829e-0d8f4b12efb9" height="250"/></a> | <p align="center"> <a href="https://rentry.co/SasukeUwumaki"><img src="https://github.com/user-attachments/assets/8982d0be-631c-4a85-9fce-1359a3cc66f1" height="250"/></a> |
 | --- | --- |
 
 
