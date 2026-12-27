@@ -49,7 +49,7 @@ $$\color{#cbf77b} \text{˚ ♫彡｡.:MW my gc ・¤ﾟ♫彡｡.:・¤ﾟ♫彡
 
 
 
-<p align="left"> <table> <td> <p align="center"> <a href="https://organz.atabook.org/"><img src="https://github.com/user-attachments/assets/78623b46-9373-4217-9d36-e193f7f33e27" height="250"/></a></td> </table>
+<p align="left"> <table> <td> <p align="center"> <a href="https://github.com/user-attachments/assets/2fe89129-5b4d-45af-8adc-72f035428f10" height="250"/></a></td> </table>
 
 
 
@@ -82,7 +82,7 @@ $$\color{#cbf77b} \text{˚ ♫彡｡.:MW my gc ・¤ﾟ♫彡｡.:・¤ﾟ♫彡
 
 <div align="center">
   
-|  <p align="center"> <a href="https://pronouns.cc/@Goreboy"><img src="https://github.com/user-attachments/assets/a73bc22f-37e0-4442-a035-fac931089ada" height="250"/></a> | <p align="center"> <a href="https://samuraiscure.straw.page"><img src="https://github.com/user-attachments/assets/af1a2b7c-6f1c-49d5-a508-f411b9d721b5" height="250"/></a> |
+|  <p align="center"> <a href="https://pronouns.cc/@Goreboy"><img src="https://github.com/user-attachments/assets/a73bc22f-37e0-4442-a035-fac931089ada" height="250"/></a> | <p align="center"> <a href="https://samuraiscure.straw.page"><img src="https://github.com/user-attachments/assets/00fd1fc7-aed2-4197-b55e-56aac013593f" height="250"/></a> |
 | --- | --- |
 
 </div>
