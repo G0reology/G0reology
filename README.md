@@ -1,5 +1,5 @@
 
-<img alt="GitHub followers" src="https://img.shields.io/github/followers/G0reology?style=flat&logoColor=%23ffffff&label=Pirates&labelColor=%23217785&color=%23d9fc97">
+<img alt="GitHub followers" src="https://img.shields.io/github/followers/G0reology?style=flat&logoColor=%23ffffff&label=Pirates&labelColor=%23217785&color=%23d9fc97&border-radius=0">
 
 <img src="https://github.com/user-attachments/assets/772440ed-237d-4b65-9fae-466208623712" alt="baku" width="1000" height="auto" align="left" />
 
